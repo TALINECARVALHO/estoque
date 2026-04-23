@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Neutrals & Surfaces based on Neutral #6D6875 */
+  --color-surface: #F8F7FA;
+  --color-surface-dim: #EAE8ED;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F4F2F7;
+  --color-surface-container: #EAE8ED;
+  --color-surface-container-high: #E2DFE4;
+  --color-surface-container-highest: #D9D6DC;
+  
+  --color-on-surface: #262429;
+  --color-on-surface-variant: #6D6875;
+  --color-inverse-surface: #6D6875;
+  --color-inverse-on-surface: #FFFFFF;
+  
+  --color-outline: #6D6875;
+  --color-outline-variant: #BDB9C3;
+  --color-surface-tint: #FFB7B2;
+
+  /* Primary Theme #FFB7B2 */
+  --color-primary: #FFB7B2;
+  --color-on-primary: #54221D;
+  --color-primary-container: #FFDFDB;
+  --color-on-primary-container: #421814;
+  --color-inverse-primary: #8C4742;
+  
+  /* Secondary Theme #FFDAC1 */
+  --color-secondary: #FFDAC1;
+  --color-on-secondary: #59391E;
+  --color-secondary-container: #FFF0E5;
+  --color-on-secondary-container: #472D18;
+  
+  /* Tertiary Theme #E2F0CB */
+  --color-tertiary: #E2F0CB;
+  --color-on-tertiary: #2F3E17;
+  --color-tertiary-container: #F4FBEA;
+  --color-on-tertiary-container: #222D11;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  /* Fixed variants */
+  --color-primary-fixed: #FFB7B2;
+  --color-primary-fixed-dim: #EFA6A1;
+  --color-on-primary-fixed: #421814;
+  --color-on-primary-fixed-variant: #6E332E;
+  
+  --color-secondary-fixed: #FFDAC1;
+  --color-secondary-fixed-dim: #EFCAA1;
+  --color-on-secondary-fixed: #472D18;
+  --color-on-secondary-fixed-variant: #6E4627;
+  
+  --color-tertiary-fixed: #E2F0CB;
+  --color-tertiary-fixed-dim: #D2E0BB;
+  --color-on-tertiary-fixed: #222D11;
+  --color-on-tertiary-fixed-variant: #425621;
+  
+  --color-background: #F8F7FA;
+  --color-on-background: #262429;
+  --color-surface-variant: #D9D6DC;
+
+  --radius-sm: 0.25rem;
+  --radius-DEFAULT: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --spacing-base: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-container-padding: 16px;
+  --spacing-card-gap: 12px;
+}
+
+@layer utilities {
+  .font-headline-lg {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: -0.02em;
+  }
+  .font-headline-md {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: -0.01em;
+  }
+  .font-body-lg {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+  .font-body-md {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+  .font-label-caps {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .font-stats-num {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+  }
+  
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+
+body {
+  background-color: var(--color-surface-bright);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Esconder setas de input number que esmagam os numeros */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
